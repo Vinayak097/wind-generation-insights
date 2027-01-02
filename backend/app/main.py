@@ -1,8 +1,14 @@
-# from fastapi import FastAPI
+from fastapi import FastAPI
+from app.routes import analysis
 
-# app = FastAPI(title="Electric City API")
 
 
+
+app = FastAPI(title="Electric City API")
+
+
+
+app.include_router(analysis.router)
 # @app.get("/analysis")
 # def analysis_check() -> dict[str,str]:
 #     return {"status": "ok"}
@@ -12,12 +18,7 @@
 #     return {"status": "ok"}
 
 
-
-
 def start():
-    #get the genreations 
-    generations = get_generations()
-    forecasts = get_forecasts()
-
-    matches = get_matches(generations, forecasts)
+    print("start")
     
+

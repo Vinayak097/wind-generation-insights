@@ -1,0 +1,325 @@
+{
+  "monthly": {
+    "averageActual": 11285.51,
+    "averageForecast": 13013.49,
+    "bias": 1727.98,
+    "mae": 1995.57,
+    "mse": 6244123.94,
+    "rmse": 2498.82,
+    "matchedPeriods": 744
+  },
+  "daily": [
+    {
+      "deliveryDate": "2026-01-02",
+      "averageActual": 15208.62,
+      "averageForecast": 18365.29,
+      "bias": 3156.67,
+      "mae": 3156.67,
+      "mse": 10322429.0,
+      "rmse": 3212.85,
+      "matchedPeriods": 24
+    },
+    {
+      "deliveryDate": "2026-01-03",
+      "averageActual": 15254.92,
+      "averageForecast": 17353.42,
+      "bias": 2098.5,
+      "mae": 2098.5,
+      "mse": 6086589.0,
+      "rmse": 2467.1,
+      "matchedPeriods": 24
+    },
+    {
+      "deliveryDate": "2026-01-04",
+      "averageActual": 13387.17,
+      "averageForecast": 14210.54,
+      "bias": 823.38,
+      "mae": 852.96,
+      "mse": 934675.79,
+      "rmse": 966.79,
+      "matchedPeriods": 24
+    },
+    {
+      "deliveryDate": "2026-01-05",
+      "averageActual": 9498.88,
+      "averageForecast": 9469.96,
+      "bias": -28.92,
+      "mae": 1031.0,
+      "mse": 1568951.0,
+      "rmse": 1252.58,
+      "matchedPeriods": 24
+    },
+    {
+      "deliveryDate": "2026-01-06",
+      "averageActual": 9345.75,
+      "averageForecast": 11464.5,
+      "bias": 2118.75,
+      "mae": 2205.33,
+      "mse": 6740105.0,
+      "rmse": 2596.17,
+      "matchedPeriods": 24
+    },
+    {
+      "deliveryDate": "2026-01-07",
+      "averageActual": 12239.25,
+      "averageForecast": 13558.5,
+      "bias": 1319.25,
+      "mae": 1359.17,
+      "mse": 2816013.33,
+      "rmse": 1678.1,
+      "matchedPeriods": 24
+    },
+    {
+      "deliveryDate": "2026-01-08",
+      "averageActual": 4496.88,
+      "averageForecast": 5128.04,
+      "bias": 631.17,
+      "mae": 1951.25,
+      "mse": 4914295.92,
+      "rmse": 2216.82,
+      "matchedPeriods": 24
+    },
+    {
+      "deliveryDate": "2026-01-09",
+      "averageActual": 10745.42,
+      "averageForecast": 11500.08,
+      "bias": 754.67,
+      "mae": 830.33,
+      "mse": 1123415.83,
+      "rmse": 1059.91,
+      "matchedPeriods": 24
+    },
+    {
+      "deliveryDate": "2026-01-10",
+      "averageActual": 8798.38,
+      "averageForecast": 8693.08,
+      "bias": -105.29,
+      "mae": 1069.79,
+      "mse": 1459589.71,
+      "rmse": 1208.13,
+      "matchedPeriods": 24
+    },
+    {
+      "deliveryDate": "2026-01-11",
+      "averageActual": 13506.0,
+      "averageForecast": 18454.46,
+      "bias": 4948.46,
+      "mae": 4948.46,
+      "mse": 25204930.21,
+      "rmse": 5020.45,
+      "matchedPeriods": 24
+    },
+    {
+      "deliveryDate": "2026-01-12",
+      "averageActual": 14445.04,
+      "averageForecast": 19353.08,
+      "bias": 4908.04,
+      "mae": 4908.04,
+      "mse": 27004315.96,
+      "rmse": 5196.57,
+      "matchedPeriods": 24
+    },
+    {
+      "deliveryDate": "2026-01-13",
+      "averageActual": 10114.71,
+      "averageForecast": 10642.12,
+      "bias": 527.42,
+      "mae": 1213.42,
+      "mse": 1826041.58,
+      "rmse": 1351.31,
+      "matchedPeriods": 24
+    },
+    {
+      "deliveryDate": "2026-01-14",
+      "averageActual": 9596.96,
+      "averageForecast": 9471.71,
+      "bias": -125.25,
+      "mae": 937.67,
+      "mse": 1084532.67,
+      "rmse": 1041.41,
+      "matchedPeriods": 24
+    },
+    {
+      "deliveryDate": "2026-01-15",
+      "averageActual": 10584.38,
+      "averageForecast": 11678.0,
+      "bias": 1093.62,
+      "mae": 1093.62,
+      "mse": 1511418.62,
+      "rmse": 1229.4,
+      "matchedPeriods": 24
+    },
+    {
+      "deliveryDate": "2026-01-16",
+      "averageActual": 7581.58,
+      "averageForecast": 7975.08,
+      "bias": 393.5,
+      "mae": 897.33,
+      "mse": 1264062.92,
+      "rmse": 1124.31,
+      "matchedPeriods": 24
+    },
+    {
+      "deliveryDate": "2026-01-17",
+      "averageActual": 5714.33,
+      "averageForecast": 7571.08,
+      "bias": 1856.75,
+      "mae": 1856.75,
+      "mse": 3686962.75,
+      "rmse": 1920.15,
+      "matchedPeriods": 24
+    },
+    {
+      "deliveryDate": "2026-01-18",
+      "averageActual": 4937.29,
+      "averageForecast": 6362.71,
+      "bias": 1425.42,
+      "mae": 1425.42,
+      "mse": 2249287.42,
+      "rmse": 1499.76,
+      "matchedPeriods": 24
+    },
+    {
+      "deliveryDate": "2026-01-19",
+      "averageActual": 6479.62,
+      "averageForecast": 5735.25,
+      "bias": -744.38,
+      "mae": 750.04,
+      "mse": 699507.21,
+      "rmse": 836.37,
+      "matchedPeriods": 24
+    },
+    {
+      "deliveryDate": "2026-01-20",
+      "averageActual": 15067.29,
+      "averageForecast": 15277.54,
+      "bias": 210.25,
+      "mae": 925.75,
+      "mse": 1565395.92,
+      "rmse": 1251.16,
+      "matchedPeriods": 24
+    },
+    {
+      "deliveryDate": "2026-01-21",
+      "averageActual": 15712.88,
+      "averageForecast": 19575.0,
+      "bias": 3862.12,
+      "mae": 3862.12,
+      "mse": 15475971.79,
+      "rmse": 3933.95,
+      "matchedPeriods": 24
+    },
+    {
+      "deliveryDate": "2026-01-22",
+      "averageActual": 16208.21,
+      "averageForecast": 18818.96,
+      "bias": 2610.75,
+      "mae": 2610.75,
+      "mse": 7476105.5,
+      "rmse": 2734.25,
+      "matchedPeriods": 24
+    },
+    {
+      "deliveryDate": "2026-01-23",
+      "averageActual": 16119.71,
+      "averageForecast": 17939.62,
+      "bias": 1819.92,
+      "mae": 1819.92,
+      "mse": 3648692.17,
+      "rmse": 1910.16,
+      "matchedPeriods": 24
+    },
+    {
+      "deliveryDate": "2026-01-24",
+      "averageActual": 15846.17,
+      "averageForecast": 17501.54,
+      "bias": 1655.38,
+      "mae": 1681.46,
+      "mse": 4006037.96,
+      "rmse": 2001.51,
+      "matchedPeriods": 24
+    },
+    {
+      "deliveryDate": "2026-01-25",
+      "averageActual": 13699.0,
+      "averageForecast": 15465.46,
+      "bias": 1766.46,
+      "mae": 1766.46,
+      "mse": 3810579.54,
+      "rmse": 1952.07,
+      "matchedPeriods": 24
+    },
+    {
+      "deliveryDate": "2026-01-26",
+      "averageActual": 10350.0,
+      "averageForecast": 12399.67,
+      "bias": 2049.67,
+      "mae": 2059.0,
+      "mse": 6048406.58,
+      "rmse": 2459.35,
+      "matchedPeriods": 24
+    },
+    {
+      "deliveryDate": "2026-01-27",
+      "averageActual": 16469.0,
+      "averageForecast": 19886.0,
+      "bias": 3417.0,
+      "mae": 3417.0,
+      "mse": 12144396.83,
+      "rmse": 3484.88,
+      "matchedPeriods": 24
+    },
+    {
+      "deliveryDate": "2026-01-28",
+      "averageActual": 5805.62,
+      "averageForecast": 11134.58,
+      "bias": 5328.96,
+      "mae": 5328.96,
+      "mse": 28683614.88,
+      "rmse": 5355.71,
+      "matchedPeriods": 24
+    },
+    {
+      "deliveryDate": "2026-01-29",
+      "averageActual": 10131.58,
+      "averageForecast": 11726.54,
+      "bias": 1594.96,
+      "mae": 1594.96,
+      "mse": 2682895.29,
+      "rmse": 1637.95,
+      "matchedPeriods": 24
+    },
+    {
+      "deliveryDate": "2026-01-30",
+      "averageActual": 15815.38,
+      "averageForecast": 17396.92,
+      "bias": 1581.54,
+      "mae": 1581.54,
+      "mse": 2905003.79,
+      "rmse": 1704.41,
+      "matchedPeriods": 24
+    },
+    {
+      "deliveryDate": "2026-01-31",
+      "averageActual": 10498.25,
+      "averageForecast": 12313.12,
+      "bias": 1814.88,
+      "mae": 1814.88,
+      "mse": 3775114.96,
+      "rmse": 1942.97,
+      "matchedPeriods": 24
+    },
+    {
+      "deliveryDate": "2026-02-01",
+      "averageActual": 6192.46,
+      "averageForecast": 6996.29,
+      "bias": 803.83,
+      "mae": 814.08,
+      "mse": 848502.92,
+      "rmse": 921.14,
+      "matchedPeriods": 24
+    }
+  ],
+  "expectedPeriods": 1488,
+  "matchedPeriods": 744
+}
